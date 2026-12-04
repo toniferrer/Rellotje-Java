@@ -1,10 +1,11 @@
 package com.mycompany.ferrer_sanchez_antoni_di03_tasca;
 
+import java.util.EventObject;
 /**
  *
  * @author toniferrer
  */
-public class AlarmaEvent{
+public class AlarmaEvent extends EventObject{
     private final String missatge;
     private final int hora;
     private final int minut;
