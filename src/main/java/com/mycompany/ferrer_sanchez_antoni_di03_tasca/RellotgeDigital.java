@@ -62,9 +62,9 @@ public class RellotgeDigital extends JPanel implements Serializable{
             if(!alarmaDisparada){
                 alarmaDisparada = true;
 
-                AlarmEvent event = new AlarmEvent(this, missatgeAlarma, horaAlarma, minutAlarma);
+                AlarmaEvent event = new AlarmaEvent(this, missatgeAlarma, horaAlarma, minutAlarma);
 
-                for(AlarmListener listener : listenerList.getListeners(AlarmListener.class)){
+                for(AlarmaListener listener : listenerList.getListeners(AlarmaListener.class)){
                     listener.alarmPerformed(event);
                 }
             }
@@ -74,12 +74,12 @@ public class RellotgeDigital extends JPanel implements Serializable{
     }
 
     // Gestió de esdeveniments
-    public void addAlarmListener(AlarmListener listener){
-        listenerList.add(AlarmListener.class, listener);
+    public void addAlarmListener(AlarmaListener listener){
+        listenerList.add(AlarmaListener.class, listener);
     }
 
-    public void removeAlarmListener(AlarmListener listener){
-        listenerList.remove(AlarmListener.class, listener);
+    public void removeAlarmListener(AlarmaListener listener){
+        listenerList.remove(AlarmaListener.class, listener);
     }
 
     // Getters i setters
